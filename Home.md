@@ -1,1 +1,1 @@
-Welcome to the electron-builder wiki!
+Welcome to the notes wiki!
